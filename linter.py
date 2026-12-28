@@ -58,6 +58,7 @@ class Verilator(Linter):
 
     cmd = ('verilator_bin', '--lint-only')
     tempfile_suffix = 'verilog'
+    column_unit = 'utf8'
     veri_vers = 5
     veridebug = False
     multiline = False
